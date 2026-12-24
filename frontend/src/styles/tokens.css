@@ -1,0 +1,57 @@
+:root {
+  /* Brand Palette - Luxury Parfumerie */
+  --color-bg: #faf8f5;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f3efe8;
+  --color-surface-muted: #ebe4d8;
+
+  --color-ink: #161412;
+  --color-ink-secondary: #524b44;
+  --color-ink-muted: #7a7167;
+
+  --color-accent: #a67c37;
+  --color-accent-hover: #8d6729;
+  --color-accent-soft: #f5eedf;
+
+  --color-border: #e4ddd0;
+  --color-border-strong: #cfc4b1;
+
+  /* Semantic Status */
+  --color-success: #2f6849;
+  --color-success-bg: #edf6f0;
+  --color-success-border: #b8dcc6;
+
+  --color-error: #9e322e;
+  --color-error-bg: #fdf1f0;
+  --color-error-border: #eab9b7;
+
+  --color-warning: #946218;
+  --color-warning-bg: #fcf6e9;
+  --color-warning-border: #ebd4a4;
+
+  --color-info: #2d5575;
+  --color-info-bg: #eff5fa;
+  --color-info-border: #bdd4e6;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --nav-height: 74px;
+
+  /* Radii & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(22, 20, 18, 0.05);
+  --shadow-md: 0 8px 24px rgba(22, 20, 18, 0.07);
+  --shadow-lg: 0 18px 40px rgba(22, 20, 18, 0.12);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
